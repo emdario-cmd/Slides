@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evidence-Informed Maths Lesson Template (2025/26)</title>
+    <style>
+        /* General Styling for Clarity */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; max-width: 900px; margin: 0 auto; padding: 20px; }
+        h1 { color: #2A4D69; border-bottom: 3px solid #4D83B0; padding-bottom: 10px; }
+        h2 { color: #537D9E; margin-top: 30px; }
+        .section { background-color: #f7f7f7; padding: 15px; border-radius: 8px; margin-bottom: 20px; border-left: 5px solid #4D83B0; }
+        .constraint { color: #B04D4D; font-weight: bold; margin-top: 5px; }
+        .cue { color: #2E8B57; font-weight: bold; margin-top: 5px; }
+        .step { margin-bottom: 15px; padding-left: 10px; border-left: 2px dashed #ccc; }
+    </style>
+</head>
+<body>
+
+    <h1>Evidence-Informed Mathematics Lesson Plan (2025/26 V5)</h1>
+    <p><strong>Topic:</strong> [INSERT LESSON TOPIC HERE]</p>
+    <p><strong>Objective:</strong> [INSERT LEARNING OBJECTIVE HERE]</p>
+
+    <div class="section">
+        <h2>1. ⏱️ Starter (5 Mins) — Daily Review</h2>
+        <p class="constraint"><strong>Ref:</strong> Rosenshine: Spaced Retrieval. Disconnected from today's topic.</p>
+        
+        <div class="step">
+            <p><strong>Q1 (High Success Rate):</strong> [Question Text]</p>
+            <p><strong>Q2 (High Success Rate):</strong> [Question Text]</p>
+        </div>
+        <div class="step">
+            <p><strong>Q3 (Increasing Difficulty):</strong> [Question Text]</p>
+            <p><strong>Q4 (Interleaving/Review):</strong> [Question Text]</p>
+            <p><strong>Q5 (Challenging Interleaving):</strong> [Question Text]</p>
+        </div>
+        <p class="cue"><strong>Teacher Cue: Retrieval:</strong> Maximise retrieval; avoid writing on board if it slows the pace.</p>
+    </div>
+
+    <div class="section">
+        <h2>2. 📝 Prerequisite Check</h2>
+        <p class="constraint"><strong>Ref:</strong> Focus strictly on prior knowledge needed for today's *specific* atom/objective.</p>
+        <p><strong>Activity:</strong> Mini-Whiteboard (MWB) Check (3 questions)</p>
+        <ol>
+            <li>[Prerequisite Question 1 - e.g., Skill X]</li>
+            <li>[Prerequisite Question 2 - e.g., Skill Y]</li>
+        </ol>
+        <p class="cue"><strong>Teacher Cue: Circulation:</strong> Circulate to the 4 least able students first. Check for [Specific Misconception from Atomisation].</p>
+    </div>
+
+    <div class="section">
+        <h2>3. 🧠 Instruction ('I Do') — Atomic Step 1</h2>
+        <p class="constraint"><strong>Ref:</strong> CLT: Minimize Extraneous Load. Economy of Language is strict.</p>
+        
+        <div class="step">
+            <p><strong>Script:</strong> [Script short explanation here, remove all 'seductive details'.]</p>
+            <p class="constraint"><strong>Note:</strong> Use 'Silent Teacher' modelling to avoid the Split-Attention Effect (do not talk while writing the procedure).</p>
+        </div>
+        <p class="cue"><strong>Teacher Cue: Check for Listening:</strong> Use 'Check for Listening' protocol immediately after the silent model.</p>
+    </div>
+
+    <div class="section">
+        <h2>4. 🤝 Work Together ('We Do') — Guided Practice</h2>
+        <p class="constraint"><strong>Ref:</strong> Rosenshine: High Success Rate (40-80% confidence).</p>
+        
+        <div class="step">
+            <p><strong>Turn and Talk Prompt (Rehearsal/Prediction):</strong> [Specific, high-leverage question, e.g., "Articulate the process for Step 2."] </p>
+            <p><strong>Protocol:</strong> 'Frame (Task). Name (Partner). Time. Go!' </p>
+        </div>
+        <div class="step">
+            <p><strong>MWB Check:</strong> [Rapid check questions on the single atom just taught.]</p>
+        </div>
+        <p class="cue"><strong>Teacher Cue: Cold Call:</strong> Action: Cold Call to check understanding. No hands up.</p>
+        <p class="cue"><strong>Teacher Cue: The Visualiser:</strong> Action: Use visualiser to sample work (Good and Bad). Select at random.</p>
+    </div>
+
+    <div class="section">
+        <h2>5. 💪 Independent Practice ('You Do')</h2>
+        <p class="constraint"><strong>Ref:</strong> Rob Coe: Cognitive Activation. Practice the exact process modelled.</p>
+        
+        <div class="step">
+            <p><strong>Task Type:</strong> [Select A, B, or C]</p>
+            <ul>
+                <li>A: Choral Answers (for vocab/facts)</li>
+                <li>B: Thumbs Up/Down (for binary checks, NPPPN sequence)</li>
+                <li><strong>C: Silent Independent Task (Focus on application)</strong></li>
+            </ul>
+        </div>
+        <p><strong>Resource:</strong> [Source e.g., DrFrostMaths Q1-5, Worksheet 1]</p>
+        <p class="cue"><strong>Teacher Cue: Show Call:</strong> Action: Use Show Call to critique work against success criteria.</p>
+        <p class="cue"><strong>Teacher Cue: Behaviour Script:</strong> If disruption occurs, use the script to make consequences predictable.</p>
+    </div>
+
+    <div class="section">
+        <h2>6. 💡 Plenary (Deeper Thinking)</h2>
+        <p><strong>Plenary Choice:</strong> [Select one]</p>
+        <ul>
+            <li>**Problem Solving/GCSE Question:** [Insert question]</li>
+            <li>**Conceptual Check:** 'Give me an example of...'</li>
+            <li>**Boundary Check:** 'What if I changed this...?'</li>
+        </ul>
+    </div>
+
+</body>
+</html>
